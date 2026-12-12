@@ -78,13 +78,42 @@ def replace_once(text: str, pattern: str, replacement: str) -> str:
     return updated
 
 
+def pull_chart(prs: int, merged: int) -> str:
+    """The ladybug marks the merged fraction along the ink line."""
+    if not 0 <= merged <= prs:
+        raise ValueError(f"Inconsistent PR counts: {merged} merged out of {prs}")
+    x = 14 + (392 * merged / prs if prs else 0)
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="420" height="67" viewBox="0 0 420 67" role="img" aria-labelledby="title">
+<title id="title">{prs} public pull requests, {merged} merged</title>
+<style>
+svg{{color:#3c3330}}@media(prefers-color-scheme:dark){{svg{{color:#f3e9db}}}}
+text{{font:16px "Segoe Print","Comic Sans MS",sans-serif;fill:currentColor}}
+tspan{{font:bold italic 22px Georgia,serif}}
+</style>
+<text x="12" y="25"><tspan>{prs}</tspan> public PRs</text>
+<text x="408" y="25" text-anchor="end"><tspan>{merged}</tspan> merged</text>
+<path d="M14 48q98 -2 196 0t196 0" fill="none" stroke="currentColor" stroke-opacity=".6" stroke-linecap="round" stroke-width="2" stroke-dasharray="4 5"/>
+<clipPath id="merged"><rect x="14" y="39" width="{x - 14:.2f}" height="18"/></clipPath>
+<g clip-path="url(#merged)" fill="#ecac3e">
+  <path d="M10 44Q94 40 220 44T410 43l-2 8Q291 54 173 51T10 53l4-5Z" opacity=".73"/>
+  <path d="M10 49Q110 44 193 48T410 48Q280 53 186 50T10 51Z"/>
+</g>
+<g transform="translate({x:.2f} 47) rotate(-12)" stroke="#352d2b" stroke-width="1.45" stroke-linecap="round" fill="#352d2b">
+  <path d="M-7 3l-2 4m7-4-1 4m6-4 1 4M8-2q-2-8 2-8m0 9q1-6 4-5" fill="none"/>
+  <circle cx="7.8" cy=".5" r="4.1"/>
+  <path d="M-11 2a9.2 9.2 0 0 1 18.4 0Q1 8-11 2Z" fill="#ffcb58"/>
+  <circle cx="-7" cy="0" r="1.1"/><circle cx="-1" cy="-4" r="1.3"/><circle cx="2" cy="1" r="1.2"/>
+  <circle cx="9" cy="0" r=".9" fill="white" stroke="none"/>
+</g>
+</svg>
+'''
+
+
 def update_readme(readme: str, prs: int, merged: int, rank: int, people: int, commits: int, today: str) -> str:
     readme = replace_once(
         readme,
-        r'(?:<a href="https://github\.com/pulls\?q=is%3Apr\+author%3AQiyuanqiii(?:\+is%3Apublic)?">)?<img src="(?:https://img\.shields\.io/badge/Open%20Source-[^"]+|\./assets/open-source-prs\.svg)" alt="[^"]+" />(?:</a>)?',
-        (f'<a href="https://github.com/pulls?q=is%3Apr+author%3A{USER}+is%3Apublic">'
-         f'<img src="https://img.shields.io/badge/Open%20Source-{prs}%20PRs%20%C2%B7%20{merged}%20Merged-2EA44F?style=for-the-badge&logo=git&logoColor=white" '
-         f'alt="{prs} public authored pull requests, {merged} merged" /></a>'),
+        r'(?<=src="\./assets/sketchbook/pulls\.svg" alt=")[^"]+',
+        f"{prs} public pull requests, {merged} merged",
     )
     if 'id="pr-snapshot"' in readme:
         readme = replace_once(
@@ -134,6 +163,8 @@ def main():
     today = f"{local_day.day} {local_day.strftime('%B %Y')}"
     readme_path = ROOT / "README.md"
     readme = update_readme(readme_path.read_bytes().decode("utf-8"), prs, merged, rank, people, commits, today)
+    chart = pull_chart(prs, merged)
+    (ROOT / "assets/sketchbook/pulls.svg").write_text(chart, encoding="utf-8", newline="\n")
     readme_path.write_bytes(readme.encode("utf-8"))
     print(f"Public PRs {prs} / {merged} merged; commit rank #{rank} / {people} ({commits} commits)")
 
