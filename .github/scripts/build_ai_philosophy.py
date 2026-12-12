@@ -1,10 +1,10 @@
-"""Render the README's AI philosophy as portable, outlined serif SVGs.
+"""Render the AI philosophy from PROFILE.md as standalone serif SVGs.
 
 Requires Python and fonttools. Run from any directory:
     python .github/scripts/build_ai_philosophy.py --font-dir C:/Windows/Fonts
 
 Georgia is used locally to outline the lettering; no font files are embedded
-or distributed. The marked README passage is the canonical editable text.
+or distributed. The marked PROFILE.md passage is the canonical editable text.
 """
 
 import argparse
@@ -106,10 +106,10 @@ def wrap(text, face, size, width):
 
 
 def source():
-    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    readme = (ROOT / "PROFILE.md").read_text(encoding="utf-8")
     match = re.search(r"<!--START_SECTION:ai-philosophy-text-->\s*(.*?)\s*<!--END_SECTION:ai-philosophy-text-->", readme, re.S)
     if not match:
-        raise ValueError("README philosophy markers are missing")
+        raise ValueError("PROFILE.md philosophy markers are missing")
     blocks = match.group(1).split("\n\n")
     title = blocks[0].removeprefix("## ")
     paragraphs = blocks[1:6]
@@ -160,8 +160,8 @@ def render(font_dir, theme, mobile):
     body = "\n".join(elements)
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">\n'
            f'<title id="title">{escape(title)}</title>\n'
-           '<desc id="desc">A personal philosophy of planning, collaboration between agents, independent review, and human responsibility. Full selectable text is in the README.</desc>\n'
-           '<!-- Generated from README.md by .github/scripts/build_ai_philosophy.py. Lettering is outlined Georgia. -->\n'
+           '<desc id="desc">A personal philosophy of planning, collaboration between agents, independent review, and human responsibility. Full selectable text is in the text profile.</desc>\n'
+           '<!-- Generated from PROFILE.md by .github/scripts/build_ai_philosophy.py. Lettering is outlined Georgia. -->\n'
            f'<defs>\n{regular.definitions()}\n{italic.definitions()}\n</defs>\n'
            f'<rect x=".5" y=".5" width="{width - 1}" height="{height - 1}" rx="4" fill="{colors["paper"]}" stroke="{colors["rule"]}"/>\n'
            f'{body}\n</svg>\n')

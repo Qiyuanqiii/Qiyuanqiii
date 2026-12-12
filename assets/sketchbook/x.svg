@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="29" height="29" viewBox="0 0 29 29" role="img" aria-labelledby="t">
+<title id="t">X</title>
+<style>
+svg{color:#342e2c;--link:#305b75;--quiet:#5b5552;--gold:#e9a834;--wash:#ffd57e;--sky:#7997a9;--milk:#fffaf0}
+@media(prefers-color-scheme:dark){svg{color:#f5e9d8;--link:#b3d9ef;--quiet:#d2c8be;--gold:#f3bc57;--wash:#efb54a;--sky:#a4bfcf;--milk:#19222d}}
+</style>
+<defs>
+
+</defs>
+<g transform="translate(4 3) rotate(-8 10 10)" stroke="currentColor" stroke-linecap="round" stroke-width="1.4" stroke-linejoin="round" fill="none"><path fill="var(--sky)" opacity=".32" stroke="none" d="M-1 10Q0-2 13 1Q24 4 20 15Q17 23 5 20Q-1 19-1 10Z"/><path d="M3 4L8 4 18 18H13ZM17 4L3 18"/></g>
+</svg>

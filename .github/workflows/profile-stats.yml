@@ -10,7 +10,7 @@ on:
     paths:
       - .github/workflows/profile-stats.yml
       - .github/scripts/refresh_profile_stats.py
-      - .github/scripts/build_community.py
+      - .github/scripts/build_sketchbook.py
 
 permissions:
   contents: write
@@ -26,17 +26,10 @@ jobs:
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
 
-      - name: Install SVG card dependency
-        run: python -m pip install fonttools==4.63.0
-
-      - name: Refresh GitHub data and existing community cards
+      - name: Refresh handwritten counts and text version
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          python .github/scripts/refresh_profile_stats.py
-          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          python .github/scripts/build_community.py --font-dir C:/Windows/Fonts
-          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+        run: python .github/scripts/refresh_profile_stats.py
 
       - name: Commit refreshed snapshots
         shell: bash
@@ -44,7 +37,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/sketchbook/pulls.svg assets/community-open-code-review-*.svg
+          git add README.md PROFILE.md assets/sketchbook/{pulls,rank}.svg
           if git diff --staged --quiet; then
             echo "No changes"
             exit 0

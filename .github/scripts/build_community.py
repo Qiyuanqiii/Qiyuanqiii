@@ -1,11 +1,11 @@
-"""Build responsive, outlined SVG community cards from the README text.
+"""Build the standalone SVG community cards from PROFILE.md.
 
 Requires Python and fonttools, as does build_ai_philosophy.py. Run:
     python .github/scripts/build_community.py --font-dir C:/Windows/Fonts
 
-The README's community-text block is the source for the name, rank, and work.
+The community-text block in PROFILE.md supplies the name, rank, and work.
 The logo is the upstream SVG preserved in assets, with attribution alongside it.
-Rank and total are refreshed in the README by refresh_profile_stats.py.
+Rank and total are refreshed in the text profile by refresh_profile_stats.py.
 """
 
 import argparse
@@ -18,10 +18,10 @@ from build_ai_philosophy import PALETTES, ROOT, Typeface, number, wrap
 
 
 def source():
-    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    readme = (ROOT / "PROFILE.md").read_text(encoding="utf-8")
     match = re.search(r"<!--START_SECTION:community-text-->\s*(.*?)\s*<!--END_SECTION:community-text-->", readme, re.S)
     if not match:
-        raise ValueError("README community markers are missing")
+        raise ValueError("PROFILE.md community markers are missing")
     passage = match.group(1)
     project = re.search(r"^### \[([^\]]+)\]\((https://github.com/[^)]+)\)$", passage, re.M)
     rank = re.search(r"\*\*Commit contributor rank: (#[0-9]+ / [0-9]+)\*\*", passage)
