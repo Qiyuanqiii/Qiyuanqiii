@@ -123,7 +123,7 @@
 </details>
 
 <p align="center">
-  <a href="https://github.com/search?q=is%3Apr+author%3AQiyuanqiii+is%3Apublic&amp;type=pullrequests"><img src="./assets/sketchbook/pulls.svg" alt="617 public pull requests, 522 merged" /></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3AQiyuanqiii+is%3Apublic&amp;type=pullrequests"><img src="./assets/sketchbook/pulls.svg" alt="619 public pull requests, 522 merged" /></a>
 </p>
 
 <p align="center">

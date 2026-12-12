@@ -13,7 +13,7 @@ I added [Antigravity support](https://github.com/alibaba/open-code-review/pull/2
 **[VulnGym](https://github.com/Tencent/VulnGym)** · Core contributor<br />
 I proposed [dataset integrity checks](https://github.com/Tencent/VulnGym/pull/86) and [trace regression tests](https://github.com/Tencent/VulnGym/pull/87) for Tencent’s benchmark.
 
-617 public pull requests, 522 merged. [All public PRs](https://github.com/search?q=is%3Apr+author%3AQiyuanqiii+is%3Apublic&type=pullrequests)
+619 public pull requests, 522 merged. [All public PRs](https://github.com/search?q=is%3Apr+author%3AQiyuanqiii+is%3Apublic&type=pullrequests)
 
 <!--START_SECTION:community-text-->
 ### [OpenCodeReview](https://github.com/alibaba/open-code-review)
