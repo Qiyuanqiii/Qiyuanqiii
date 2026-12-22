@@ -13,7 +13,7 @@ I added [Antigravity support](https://github.com/alibaba/open-code-review/pull/2
 **[VulnGym](https://github.com/Tencent/VulnGym)** · Core contributor<br />
 I proposed [dataset integrity checks](https://github.com/Tencent/VulnGym/pull/86) and [trace regression tests](https://github.com/Tencent/VulnGym/pull/87) for Tencent’s benchmark.
 
-818 public pull requests, 628 merged. [All public PRs](https://github.com/search?q=is%3Apr+author%3AQiyuanqiii+is%3Apublic&type=pullrequests)
+819 public pull requests, 628 merged. [All public PRs](https://github.com/search?q=is%3Apr+author%3AQiyuanqiii+is%3Apublic&type=pullrequests)
 
 <!--START_SECTION:community-text-->
 ### [OpenCodeReview](https://github.com/alibaba/open-code-review)
@@ -28,7 +28,7 @@ My contributions:
 - **PR review.** I review pull requests for security vulnerabilities, robustness, and failure handling.
 <!--END_SECTION:community-text-->
 
-Snapshot: 22 December 2026. Ranked by 30 attributed commits in [GitHub's contributor list](https://github.com/alibaba/open-code-review/graphs/contributors); bots excluded from both rank and total. Reviews and issues are separate from this rank. [My pull requests](https://github.com/alibaba/open-code-review/pulls?q=is%3Apr+author%3AQiyuanqiii)
+Snapshot: 23 December 2026. Ranked by 30 attributed commits in [GitHub's contributor list](https://github.com/alibaba/open-code-review/graphs/contributors); bots excluded from both rank and total. Reviews and issues are separate from this rank. [My pull requests](https://github.com/alibaba/open-code-review/pulls?q=is%3Apr+author%3AQiyuanqiii)
 
 The chart counts public PRs I opened across GitHub, including those in my own repositories. [GitHub Actions](./.github/workflows/profile-stats.yml) updates the chart and ranking.
 
