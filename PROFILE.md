@@ -18,7 +18,7 @@ I proposed [dataset integrity checks](https://github.com/Tencent/VulnGym/pull/86
 <!--START_SECTION:community-text-->
 ### [OpenCodeReview](https://github.com/alibaba/open-code-review)
 
-**Commit contributor rank: #4 / 251**
+**Commit contributor rank: #4 / 253**
 
 My contributions:
 
@@ -28,7 +28,7 @@ My contributions:
 - **PR review.** I review pull requests for security vulnerabilities, robustness, and failure handling.
 <!--END_SECTION:community-text-->
 
-Snapshot: 23 December 2026. Ranked by 30 attributed commits in [GitHub's contributor list](https://github.com/alibaba/open-code-review/graphs/contributors); bots excluded from both rank and total. Reviews and issues are separate from this rank. [My pull requests](https://github.com/alibaba/open-code-review/pulls?q=is%3Apr+author%3AQiyuanqiii)
+Snapshot: 24 December 2026. Ranked by 30 attributed commits in [GitHub's contributor list](https://github.com/alibaba/open-code-review/graphs/contributors); bots excluded from both rank and total. Reviews and issues are separate from this rank. [My pull requests](https://github.com/alibaba/open-code-review/pulls?q=is%3Apr+author%3AQiyuanqiii)
 
 The chart counts public PRs I opened across GitHub, including those in my own repositories. [GitHub Actions](./.github/workflows/profile-stats.yml) updates the chart and ranking.
 
