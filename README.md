@@ -14,25 +14,6 @@
 
 ### <img src="./assets/sketchbook/open-source.svg" alt="Open source" />
 
-<p>
-  <a href="https://github.com/alibaba/open-code-review"><picture><source media="(max-width: 501px)" srcset="./assets/sketchbook/opencodereview-small.svg" /><img src="./assets/sketchbook/opencodereview.svg" alt="OpenCodeReview · Community reviewer" /></picture></a><br />
-  <picture><img src="./assets/sketchbook/added.svg" alt="I added" /></picture>
-  <a href="https://github.com/alibaba/open-code-review/pull/2111"><img src="./assets/sketchbook/antigravity.svg" alt="Antigravity support" /></a>
-  <picture><img src="./assets/sketchbook/and.svg" alt="and" /></picture>&nbsp;<a href="https://github.com/alibaba/open-code-review/pull/2107"><img src="./assets/sketchbook/coverage.svg" alt="CI review coverage reports" /></a>
-  <picture><img src="./assets/sketchbook/alibaba.svg" alt="to Alibaba’s code review tool." /></picture>
-</p>
-
-<p>
-  <a href="https://github.com/Tencent/VulnGym"><picture><source media="(max-width: 501px)" srcset="./assets/sketchbook/vulngym-small.svg" /><img src="./assets/sketchbook/vulngym.svg" alt="VulnGym · Core contributor" /></picture></a><br />
-  <picture><img src="./assets/sketchbook/proposed.svg" alt="I proposed" /></picture>
-  <a href="https://github.com/Tencent/VulnGym/pull/86"><img src="./assets/sketchbook/datasets.svg" alt="dataset integrity checks" /></a>
-  <picture><img src="./assets/sketchbook/and.svg" alt="and" /></picture>&nbsp;<a href="https://github.com/Tencent/VulnGym/pull/87"><img src="./assets/sketchbook/traces.svg" alt="trace regression tests" /></a>
-  <picture><img src="./assets/sketchbook/tencent.svg" alt="for Tencent’s benchmark." /></picture>
-</p>
-
-<details>
-<summary><picture><img src="./assets/sketchbook/ranking.svg" alt="Project contributions" align="middle" /></picture></summary>
-
 <table>
 <tr>
 <td id="ocr-page" valign="top" width="50%">
@@ -119,8 +100,6 @@
 </td>
 </tr>
 </table>
-
-</details>
 
 <p align="center">
   <a href="https://github.com/search?q=is%3Apr+author%3AQiyuanqiii+is%3Apublic&amp;type=pullrequests"><img src="./assets/sketchbook/pulls.svg" alt="819 public pull requests, 628 merged" /></a>

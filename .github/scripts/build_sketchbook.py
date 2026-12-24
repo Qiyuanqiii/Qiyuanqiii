@@ -88,12 +88,6 @@ def link(name, size=15, arrow=False, inset=4):
     save(name, w + 2 * inset + (14 if arrow else 0), 28, line)
 
 
-def plain(name):
-    text = labels[name]
-    margin = 1 if name == "and" else 2
-    save(name, ceil(body.measure(text, 15)) + 2*margin, 28, body.line(text, margin, 18, 15, INK))
-
-
 def summary(name):
     text = labels[name]
     w = ceil(bold.measure(text, 14.5))
@@ -180,23 +174,6 @@ def mark(kind, x, y, color, scale=1):
 <path fill="{color}" opacity=".28" d="M4 22Q7 2 31 4C52 8 47 36 36 42Q24 50 9 39Q2 35 4 22Z"/>
 <path fill="none" stroke="{color}" stroke-width="1.4" stroke-linecap="round" d="M7 42Q21 46 41 41M14 46Q23 48 34 45"/>
 {rays}<g stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{MARKS[kind]}</g></g>'''
-
-
-def projects():
-    for name, kind, color in [("opencodereview", "review", GOLD), ("vulngym", "gym", SKY)]:
-        label, role = labels[name].split(" · ")
-        next_x = ceil(pen.measure(label, 24)) + 76
-        for small in (False, True):
-            y = 25 if small else 32
-            art = mark(kind, 2, 1, color, .97) + title(label, 59, y, 24)
-            if small:
-                art += body.line(role, 59, 47, 14.5, QUIET)
-                width = max(next_x, ceil(body.measure(role, 14.5))+64)
-            else:
-                art += star(next_x, 25, .58)
-                art += body.line(role, next_x+13, 31, 15, QUIET)
-                width = next_x+18+ceil(body.measure(role, 15))
-            save(name+("-small" if small else ""), width, 54, art, labels[name])
 
 
 def project_mark(project, repo):
@@ -379,15 +356,7 @@ if __name__ == "__main__":
     workbench(282, "-small")
     intro()
     contacts()
-    projects()
-    for name in ("added", "proposed", "and", "alibaba", "tencent"):
-        plain(name)
-    for name in ("antigravity", "datasets", "traces"):
-        link(name)
-    # Keep the conjunction and this link together on a 320px phone.
-    link("coverage", size=14.5, inset=2)
-    for name in ("ranking", "work-notes"):
-        summary(name)
+    summary("work-notes")
     for name in ("contributors", "my-pulls", "actions", "text", "notes-text"):
         link(name, size=13.5, arrow=True, inset=6)
     project, repo, rank, items = community.source()
