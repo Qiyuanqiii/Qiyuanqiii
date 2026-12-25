@@ -45,7 +45,7 @@
 </picture></a></td></tr></table>
 <p align="center">
   <a href="https://github.com/alibaba/open-code-review"><img src="./assets/sketchbook/project.svg" alt="OpenCodeReview · alibaba/open-code-review" /></a>
-  <picture><img src="./assets/sketchbook/rank.svg" alt="Commit contributor rank #4 / 254. 30 attributed commits on 25 December 2026." /></picture>
+  <picture><img src="./assets/sketchbook/rank.svg" alt="Commit contributor rank #4 / 256. 30 attributed commits on 26 December 2026." /></picture>
 </p>
 <p>
   <picture><source media="(max-width: 501px)" srcset="./assets/sketchbook/contributions-small.svg" /><source media="(max-width: 1119px)" srcset="./assets/sketchbook/contributions-medium.svg" /><img src="./assets/sketchbook/contributions.svg" alt="My contributions. Review memory. I’m leading work on a memory system that checks past review decisions against new code. Business knowledge extraction. I lead the effort to extract business rules from code, commit history, and PR discussions. Issue assessment. I assess the rationale, feasibility, and scope of proposed changes. PR review. I review pull requests for security vulnerabilities, robustness, and failure handling." /></picture>
@@ -102,7 +102,7 @@
 </table>
 
 <p align="center">
-  <a href="https://github.com/search?q=is%3Apr+author%3AQiyuanqiii+is%3Apublic&amp;type=pullrequests"><img src="./assets/sketchbook/pulls.svg" alt="823 public pull requests, 637 merged" /></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3AQiyuanqiii+is%3Apublic&amp;type=pullrequests"><img src="./assets/sketchbook/pulls.svg" alt="824 public pull requests, 642 merged" /></a>
 </p>
 
 <p align="center">
