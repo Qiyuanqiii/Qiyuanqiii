@@ -33,7 +33,7 @@ bold = Typeface(FONTS / "segoeprb.ttf", "b")
 body = Typeface(FONTS / "segoepr.ttf", "r")
 readme = (ROOT / "README.md").read_text("utf-8")
 labels = {name: unescape(alt) for name, alt in re.findall(
-    r'src="\./assets/sketchbook/([\w-]+)\.svg" alt="([^"]+)"', readme)}
+    r'src="[^"]*/assets/sketchbook/([\w-]+)\.svg(?:\?v=[0-9a-f]+)?" alt="([^"]+)"', readme)}
 
 
 def save(name, w, h, contents, title=None):

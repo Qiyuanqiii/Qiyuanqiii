@@ -7,6 +7,7 @@ set; the script leaves existing files untouched if any API request fails.
 from __future__ import annotations
 
 from datetime import datetime, timedelta, timezone
+from hashlib import sha256
 import json
 import os
 from pathlib import Path
@@ -146,8 +147,13 @@ def refresh(root, prs, merged, rank, people, commits, day):
     paths = [root / "README.md", root / "PROFILE.md", assets / "pulls.svg", assets / "rank.svg"]
     readme, plain, chart, ranking = (path.read_text(encoding="utf-8") for path in paths)
     chart, ranking = ink_stats(chart, ranking, *data)
-    for name, text in (("pulls", summary), ("rank", label)):
-        readme = replace_once(readme, rf'(?<=src="\./assets/sketchbook/{name}\.svg" alt=")[^"]+', text)
+    # Give Camo a new URL only when the drawing itself changes.
+    for name, text, drawing in (("pulls", summary, chart), ("rank", label, ranking)):
+        version = sha256(drawing.encode("utf-8")).hexdigest()[:12]
+        readme = replace_once(
+            readme, rf'(?<=/assets/sketchbook/{name}\.svg)(?:\?v=[0-9a-f]+)?" alt="[^"]+"',
+            f'?v={version}" alt="{text}"',
+        )
     plain = replace_once(plain, r"\d+ public pull requests, \d+ merged", summary)
     plain = replace_once(plain, r"Commit contributor rank: #\d+ / \d+", f"Commit contributor rank: #{rank} / {people}")
     plain = replace_once(plain, r"Snapshot: [^\n]+? attributed commits in",
