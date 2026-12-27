@@ -11,9 +11,14 @@ on:
       - .github/workflows/profile-stats.yml
       - .github/scripts/refresh_profile_stats.py
       - .github/scripts/build_sketchbook.py
+      - .github/scripts/stage_profile_images.py
+      - assets/sketchbook/**
+      - README.md
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: refresh-public-contribution-stats
@@ -21,8 +26,12 @@ concurrency:
 
 jobs:
   refresh:
+    if: github.ref == 'refs/heads/main'
     runs-on: windows-latest
     timeout-minutes: 12
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
 
@@ -30,6 +39,18 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python .github/scripts/refresh_profile_stats.py
+
+      # Publish the new drawings before pointing the README at them.
+      - name: Stage profile images
+        run: python .github/scripts/stage_profile_images.py
+
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: _site
+
+      - name: Publish profile images
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
 
       - name: Commit refreshed snapshots
         shell: bash
