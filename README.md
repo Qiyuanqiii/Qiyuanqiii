@@ -45,7 +45,7 @@
 </picture></a></td></tr></table>
 <p align="center">
   <a href="https://github.com/alibaba/open-code-review"><img src="https://qiyuanqiii.github.io/Qiyuanqiii/assets/sketchbook/project.svg" alt="OpenCodeReview · alibaba/open-code-review" /></a>
-  <picture><img src="https://qiyuanqiii.github.io/Qiyuanqiii/assets/sketchbook/rank.svg?v=8cb96b7c13b1" alt="Commit contributor rank #4 / 259. 30 attributed commits on 28 December 2026." /></picture>
+  <picture><img src="https://qiyuanqiii.github.io/Qiyuanqiii/assets/sketchbook/rank.svg?v=91e45390280d" alt="Commit contributor rank #4 / 264. 30 attributed commits on 29 December 2026." /></picture>
 </p>
 <p>
   <picture><source media="(max-width: 501px)" srcset="https://qiyuanqiii.github.io/Qiyuanqiii/assets/sketchbook/contributions-small.svg" /><source media="(max-width: 1119px)" srcset="https://qiyuanqiii.github.io/Qiyuanqiii/assets/sketchbook/contributions-medium.svg" /><img src="https://qiyuanqiii.github.io/Qiyuanqiii/assets/sketchbook/contributions.svg" alt="My contributions. Review memory. I’m leading work on a memory system that checks past review decisions against new code. Business knowledge extraction. I lead the effort to extract business rules from code, commit history, and PR discussions. Issue assessment. I assess the rationale, feasibility, and scope of proposed changes. PR review. I review pull requests for security vulnerabilities, robustness, and failure handling." /></picture>
@@ -102,7 +102,7 @@
 </table>
 
 <p align="center">
-  <a href="https://github.com/search?q=is%3Apr+author%3AQiyuanqiii+is%3Apublic&amp;type=pullrequests"><img src="https://qiyuanqiii.github.io/Qiyuanqiii/assets/sketchbook/pulls.svg?v=ce48150925fe" alt="836 public pull requests, 712 merged" /></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3AQiyuanqiii+is%3Apublic&amp;type=pullrequests"><img src="https://qiyuanqiii.github.io/Qiyuanqiii/assets/sketchbook/pulls.svg?v=a44e5b1f694f" alt="839 public pull requests, 732 merged" /></a>
 </p>
 
 <p align="center">
