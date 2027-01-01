@@ -45,7 +45,7 @@
 </picture></a></td></tr></table>
 <p align="center">
   <a href="https://github.com/alibaba/open-code-review"><img src="https://qiyuanqiii.github.io/Qiyuanqiii/assets/sketchbook/project.svg" alt="OpenCodeReview · alibaba/open-code-review" /></a>
-  <picture><img src="https://qiyuanqiii.github.io/Qiyuanqiii/assets/sketchbook/rank.svg?v=a604efa26c4c" alt="Commit contributor rank #4 / 269. 30 attributed commits on 1 January 2027." /></picture>
+  <picture><img src="https://qiyuanqiii.github.io/Qiyuanqiii/assets/sketchbook/rank.svg?v=a4217753ea1c" alt="Commit contributor rank #4 / 269. 30 attributed commits on 2 January 2027." /></picture>
 </p>
 <p>
   <picture><source media="(max-width: 501px)" srcset="https://qiyuanqiii.github.io/Qiyuanqiii/assets/sketchbook/contributions-small.svg" /><source media="(max-width: 1119px)" srcset="https://qiyuanqiii.github.io/Qiyuanqiii/assets/sketchbook/contributions-medium.svg" /><img src="https://qiyuanqiii.github.io/Qiyuanqiii/assets/sketchbook/contributions.svg" alt="My contributions. Review memory. I’m leading work on a memory system that checks past review decisions against new code. Business knowledge extraction. I lead the effort to extract business rules from code, commit history, and PR discussions. Issue assessment. I assess the rationale, feasibility, and scope of proposed changes. PR review. I review pull requests for security vulnerabilities, robustness, and failure handling." /></picture>
@@ -102,7 +102,7 @@
 </table>
 
 <p align="center">
-  <a href="https://github.com/search?q=is%3Apr+author%3AQiyuanqiii+is%3Apublic&amp;type=pullrequests"><img src="https://qiyuanqiii.github.io/Qiyuanqiii/assets/sketchbook/pulls.svg?v=390a58551fa1" alt="952 public pull requests, 833 merged" /></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3AQiyuanqiii+is%3Apublic&amp;type=pullrequests"><img src="https://qiyuanqiii.github.io/Qiyuanqiii/assets/sketchbook/pulls.svg?v=6fe24bfb9633" alt="1021 public pull requests, 838 merged" /></a>
 </p>
 
 <p align="center">
